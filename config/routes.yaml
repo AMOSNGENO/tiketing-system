@@ -1,6 +1,10 @@
-uvdesk:
-    resource: .
-    type: uvdesk
-uvdesk_extensions:
-    resource: .
-    type: uvdesk_extensions
+# config/routes.yaml
+uvdesk_core:
+  resource: "@UVDeskCoreFrameworkBundle/Resources/config/routes.yaml"
+  prefix: /
+
+uvdesk_support_center:
+  resource: "@UVDeskSupportCenterBundle/Resources/config/routes.yaml"
+  prefix: /
+
+# Add other bundles as needed
